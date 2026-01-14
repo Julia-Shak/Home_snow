@@ -1,1 +1,1 @@
-Изменение из new-branch и master
+>>>> Изменение из new-branch
